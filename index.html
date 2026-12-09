@@ -352,10 +352,10 @@ const sectionInfo={home:{name:'Workspace',text:'Welcome to the workspace. Use th
 function showToast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>t.classList.remove('show'),2200)}
 const centralView=$('#centralView');
 const projectData=[
- {title:'Packaging Design',type:'Packaging · Product communication',image:'https://bitanegahdar.com/cover%20Packaging.jpg',url:'https://bitanegahdar.com/packaging.html',desc:'Packaging systems and product presentation.'},
- {title:'Printing & Editorial',type:'Print · Editorial design',image:'https://bitanegahdar.com/cover%20printing.jpg',url:'https://bitanegahdar.com/printing.html',desc:'Print-focused design and visual communication.'},
- {title:'Logo & Visual Identity',type:'Branding · Identity',image:'https://bitanegahdar.com/cover%20logo.jpg',url:'https://bitanegahdar.com/logo.html',desc:'Identity systems built around recognition and meaning.'},
- {title:'Creative Portfolio',type:'Creative direction · Visual experiments',image:'https://bitanegahdar.com/cover%20creativity.jpg',url:'https://bitanegahdar.com/creative.html',desc:'Selected creative work and visual explorations.'}
+ {title:'Packaging Design',type:'Packaging · Product communication',image:'https://bitanegahdar.com/cover%20Packaging.webp',url:'https://bitanegahdar.com/packaging.html',desc:'Packaging systems and product presentation.'},
+ {title:'Printing & Editorial',type:'Print · Editorial design',image:'https://bitanegahdar.com/cover%20printing.webp',url:'https://bitanegahdar.com/printing.html',desc:'Print-focused design and visual communication.'},
+ {title:'Logo & Visual Identity',type:'Branding · Identity',image:'https://bitanegahdar.com/cover%20logo.webp',url:'https://bitanegahdar.com/logo.html',desc:'Identity systems built around recognition and meaning.'},
+ {title:'Creative Portfolio',type:'Creative direction · Visual experiments',image:'https://bitanegahdar.com/cover%20creativity.webp',url:'https://bitanegahdar.com/creative.html',desc:'Selected creative work and visual explorations.'}
 ];
 const sectionBackgrounds={};
 function sectionTools(section){return '<div class="section-tools"><label class="section-upload">＋ Upload section background<input type="file" accept="image/*" data-background-upload="'+section+'" hidden></label><span class="small-note">Background image is previewed locally in this browser.</span></div><a class="site-link" href="https://bitanegahdar.ir" target="_blank" rel="noopener">Open Psychology Website ↗</a>'}
