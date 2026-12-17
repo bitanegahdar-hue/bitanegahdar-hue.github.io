@@ -206,6 +206,97 @@ body:has(.subpage:target) .home{display:none}
   .about-section p{font-size:16px!important}
 }
 
+
+.contact-links{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:18px;
+  margin:34px auto 0;
+  font:21px/1.5 Arial,Helvetica,sans-serif;
+}
+.contact-links a{display:block;padding:4px 10px}
+.contact-phone{
+  font-weight:700;
+  animation:phoneBlink 1.35s ease-in-out infinite;
+}
+@keyframes phoneBlink{
+  0%,100%{opacity:1;color:var(--ink)}
+  50%{opacity:.38;color:var(--accent)}
+}
+.contact-forms{
+  max-width:680px;
+  margin:48px auto 0;
+  display:grid;
+  gap:22px;
+  text-align:left;
+}
+.contact-form-card{
+  padding:25px;
+  border:1px solid #e4dbd1;
+  border-radius:12px;
+  background:rgba(255,255,255,.38);
+}
+.contact-form-card h3{
+  margin:0 0 10px;
+  text-align:center;
+  font:700 20px/1.4 Arial,Helvetica,sans-serif;
+}
+.contact-form-card .form-intro{
+  margin:0 auto 20px;
+  text-align:center;
+  font:15px/1.7 Arial,Helvetica,sans-serif;
+}
+.contact-form-card label{
+  display:block;
+  margin:14px 0 7px;
+  color:var(--ink);
+  font:700 14px/1.4 Arial,Helvetica,sans-serif;
+}
+.contact-form-card input,
+.contact-form-card textarea{
+  width:100%;
+  padding:12px 13px;
+  border:1px solid #d8c9bf;
+  border-radius:6px;
+  background:#fffdfa;
+  color:var(--ink);
+  font:16px/1.5 Arial,Helvetica,sans-serif;
+}
+.contact-form-card textarea{min-height:110px;resize:vertical}
+.contact-form-card button{
+  display:block;
+  margin:18px auto 0;
+  padding:12px 25px;
+  border:1px solid var(--ink);
+  border-radius:4px;
+  background:var(--ink);
+  color:#fff;
+  font:700 15px Arial,Helvetica,sans-serif;
+  cursor:pointer;
+}
+.contact-form-card button:hover{background:var(--accent);border-color:var(--accent)}
+.contact-form-note{
+  max-width:650px;
+  margin:18px auto 0!important;
+  font:13px/1.7 Arial,Helvetica,sans-serif!important;
+}
+@media(max-width:650px){
+  .contact-links{font-size:19px;gap:15px}
+  .contact-form-card{padding:20px 16px}
+}
+
+.contact-language-switch{margin:-12px auto 28px}
+.contact-persian{direction:rtl}
+.contact-persian .contact-forms{text-align:right}
+.contact-persian .contact-form-card h3,
+.contact-persian .contact-form-card .form-intro{text-align:center}
+.contact-persian .contact-form-card label{text-align:right}
+.contact-persian .contact-form-card input,
+.contact-persian .contact-form-card textarea{direction:rtl;text-align:right;font-family:Arial,Tahoma,sans-serif}
+.contact-persian .contact-form-card button{font-family:Arial,Tahoma,sans-serif}
+.contact-persian .contact-form-note{direction:rtl}
+
 </style>
 </head>
 <body>
@@ -245,11 +336,6 @@ body:has(.subpage:target) .home{display:none}
     </div>
 
     <div class="about-section">
-      <h3>Professional Experience</h3>
-      <p>Professional experience includes graphic design, brand consulting, packaging design, exhibition materials, social media design, print production, and visual communication.</p>
-    </div>
-
-    <div class="about-section">
       <h3>Core Practice</h3>
       <div class="tool-list">
         <span class="tool-chip">Visual Identity</span>
@@ -282,11 +368,6 @@ body:has(.subpage:target) .home{display:none}
       <span>بیش از ۱۵ سال تجربه طراحی</span>
       <span>برند و هویت بصری</span>
       <span>روان‌شناسی و فرهنگ بصری</span>
-    </div>
-
-    <div class="about-section">
-      <h3>سوابق حرفه‌ای</h3>
-      <p>تجربه حرفه‌ای من حوزه‌های تبلیغات، نشر، ساخت‌وساز، فناوری، بسته‌بندی، طراحی اجتماعی، تولیدات چاپی و ارتباطات بصری را دربرمی‌گیرد.</p>
     </div>
 
     <div class="about-section">
@@ -343,15 +424,171 @@ function setAboutLanguage(language){
 </section>
 
 <section class="subpage" id="contact">
-  <h2>Contact</h2>
-  <div class="contact-links">
-    <a href="mailto:bitanegahdar@gmail.com">Email</a>
-    <a href="tel:+989119382619">+98 911 938 2619</a>
-    <a href="https://www.instagram.com/bitanegahdar.ir/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.linkedin.com/in/bita-negahdar/" target="_blank" rel="noopener">LinkedIn</a>
+  <h2 id="contact-title">Contact</h2>
+
+  <div class="language-switch contact-language-switch" role="group" aria-label="Choose Contact page language">
+    <button type="button" id="contact-en-button" aria-pressed="true" onclick="setContactLanguage('en')">English</button>
+    <button type="button" id="contact-fa-button" aria-pressed="false" onclick="setContactLanguage('fa')">فارسی</button>
   </div>
-  <p style="margin-top:38px"><a href="mailto:bitanegahdar@gmail.com?subject=Portfolio%20inquiry">Send an inquiry ↗</a></p>
-  <a class="back" href="#">← Back to Home</a>
+
+  <div id="contact-en">
+    <div class="contact-links">
+      <a href="mailto:bitanegahdar@gmail.com">Email · bitanegahdar@gmail.com</a>
+      <a class="contact-phone" href="tel:+989119382619">+98 911 938 2619</a>
+      <a href="https://www.instagram.com/bitanegahdar.ir/" target="_blank" rel="noopener">Instagram · @bitanegahdar.ir</a>
+      <a href="https://www.linkedin.com/in/bita-negahdar/" target="_blank" rel="noopener">LinkedIn · Bita Negahdar</a>
+    </div>
+
+    <div class="contact-forms">
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="Portfolio request — More work samples" data-subject-en="Portfolio request — More work samples" data-subject-fa="درخواست نمونه‌کارهای بیشتر">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>Request More Work Samples</h3>
+        <p class="form-intro">Tell me which type of work you would like to see.</p>
+        <label for="samples-name">Your name</label>
+        <input id="samples-name" type="text" name="Name" autocomplete="name" placeholder="Your name">
+        <label for="samples-email">Email address</label>
+        <input id="samples-email" type="email" name="Email" autocomplete="email" placeholder="Your email">
+        <label for="samples-phone">Mobile number</label>
+        <input id="samples-phone" type="tel" name="Mobile" autocomplete="tel" placeholder="Your mobile number">
+        <label for="samples-message">What kind of samples are you looking for?</label>
+        <textarea id="samples-message" name="Message" required placeholder="Please describe the work you would like to see..."></textarea>
+        <button type="submit">Send Request ↗</button>
+      </form>
+
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="Portfolio inquiry — A question" data-subject-en="Portfolio inquiry — A question" data-subject-fa="پرسش و ارتباط">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>Ask a Question</h3>
+        <p class="form-intro">Send me your question and I will get back to you.</p>
+        <label for="question-name">Your name</label>
+        <input id="question-name" type="text" name="Name" autocomplete="name" placeholder="Your name">
+        <label for="question-email">Email address</label>
+        <input id="question-email" type="email" name="Email" autocomplete="email" placeholder="Your email">
+        <label for="question-phone">Mobile number</label>
+        <input id="question-phone" type="tel" name="Mobile" autocomplete="tel" placeholder="Your mobile number">
+        <label for="question-message">Your question</label>
+        <textarea id="question-message" name="Message" required placeholder="Write your question here..."></textarea>
+        <button type="submit">Send Question ↗</button>
+      </form>
+
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="Portfolio inquiry — Project / Commission" data-subject-en="Portfolio inquiry — Project / Commission" data-subject-fa="درخواست همکاری یا سفارش پروژه">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>Discuss a Project</h3>
+        <p class="form-intro">Share a few details about the project or commission you have in mind.</p>
+        <label for="project-name">Your name</label>
+        <input id="project-name" type="text" name="Name" autocomplete="name" placeholder="Your name">
+        <label for="project-email">Email address</label>
+        <input id="project-email" type="email" name="Email" autocomplete="email" placeholder="Your email">
+        <label for="project-phone">Mobile number</label>
+        <input id="project-phone" type="tel" name="Mobile" autocomplete="tel" placeholder="Your mobile number">
+        <label for="project-message">Project details</label>
+        <textarea id="project-message" name="Message" required placeholder="Describe your project, goals, and timeline..."></textarea>
+        <button type="submit">Send Project Inquiry ↗</button>
+      </form>
+    </div>
+    <p class="contact-form-note">Please provide at least one way to reach you: an email address or a mobile number.</p>
+    <a class="back" href="#">← Back to Home</a>
+  </div>
+
+  <div id="contact-fa" class="contact-persian" lang="fa" dir="rtl" hidden>
+    <div class="contact-links">
+      <a href="mailto:bitanegahdar@gmail.com">ایمیل · bitanegahdar@gmail.com</a>
+      <a class="contact-phone" href="tel:+989119382619">+98 911 938 2619</a>
+      <a href="https://www.instagram.com/bitanegahdar.ir/" target="_blank" rel="noopener">اینستاگرام · @bitanegahdar.ir</a>
+      <a href="https://www.linkedin.com/in/bita-negahdar/" target="_blank" rel="noopener">لینکدین · Bita Negahdar</a>
+    </div>
+
+    <div class="contact-forms">
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="درخواست نمونه‌کارهای بیشتر">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>درخواست نمونه‌کارهای بیشتر</h3>
+        <p class="form-intro">مشخص کنید مایل هستید نمونه‌هایی از کدام حوزه کاری را دریافت کنید.</p>
+        <label for="samples-name-fa">نام شما</label>
+        <input id="samples-name-fa" type="text" name="Name" autocomplete="name" placeholder="نام شما">
+        <label for="samples-email-fa">آدرس ایمیل</label>
+        <input id="samples-email-fa" type="email" name="Email" autocomplete="email" placeholder="ایمیل شما">
+        <label for="samples-phone-fa">شماره موبایل</label>
+        <input id="samples-phone-fa" type="tel" name="Mobile" autocomplete="tel" placeholder="شماره موبایل شما">
+        <label for="samples-message-fa">به دنبال چه نوع نمونه‌کارهایی هستید؟</label>
+        <textarea id="samples-message-fa" name="Message" required placeholder="لطفاً نوع نمونه‌کار موردنظرتان را توضیح دهید..."></textarea>
+        <button type="submit">ارسال درخواست ↗</button>
+      </form>
+
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="پرسش و ارتباط">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>طرح پرسش</h3>
+        <p class="form-intro">پرسش خود را بنویسید تا برای پاسخ‌گویی با شما در ارتباط باشم.</p>
+        <label for="question-name-fa">نام شما</label>
+        <input id="question-name-fa" type="text" name="Name" autocomplete="name" placeholder="نام شما">
+        <label for="question-email-fa">آدرس ایمیل</label>
+        <input id="question-email-fa" type="email" name="Email" autocomplete="email" placeholder="ایمیل شما">
+        <label for="question-phone-fa">شماره موبایل</label>
+        <input id="question-phone-fa" type="tel" name="Mobile" autocomplete="tel" placeholder="شماره موبایل شما">
+        <label for="question-message-fa">پرسش شما</label>
+        <textarea id="question-message-fa" name="Message" required placeholder="پرسش خود را اینجا بنویسید..."></textarea>
+        <button type="submit">ارسال پرسش ↗</button>
+      </form>
+
+      <form class="contact-form-card" action="https://formsubmit.co/bitanegahdar@gmail.com" method="POST" onsubmit="return validateContactForm(this)">
+        <input type="hidden" name="_subject" value="درخواست همکاری یا سفارش پروژه">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" style="display:none">
+        <h3>گفت‌وگو درباره پروژه</h3>
+        <p class="form-intro">اطلاعات اولیه پروژه یا سفارش موردنظرتان را با من در میان بگذارید.</p>
+        <label for="project-name-fa">نام شما</label>
+        <input id="project-name-fa" type="text" name="Name" autocomplete="name" placeholder="نام شما">
+        <label for="project-email-fa">آدرس ایمیل</label>
+        <input id="project-email-fa" type="email" name="Email" autocomplete="email" placeholder="ایمیل شما">
+        <label for="project-phone-fa">شماره موبایل</label>
+        <input id="project-phone-fa" type="tel" name="Mobile" autocomplete="tel" placeholder="شماره موبایل شما">
+        <label for="project-message-fa">جزئیات پروژه</label>
+        <textarea id="project-message-fa" name="Message" required placeholder="درباره پروژه، هدف‌ها و زمان‌بندی موردنظرتان توضیح دهید..."></textarea>
+        <button type="submit">ارسال درخواست همکاری ↗</button>
+      </form>
+    </div>
+    <p class="contact-form-note">لطفاً دست‌کم یکی از راه‌های ارتباطی، یعنی ایمیل یا شماره موبایل، را وارد کنید.</p>
+    <a class="back" href="#">بازگشت به صفحه اصلی ←</a>
+  </div>
 </section>
+
+<script>
+function setContactLanguage(language){
+  const isPersian = language === 'fa';
+  const english = document.getElementById('contact-en');
+  const persian = document.getElementById('contact-fa');
+  const enButton = document.getElementById('contact-en-button');
+  const faButton = document.getElementById('contact-fa-button');
+  const title = document.getElementById('contact-title');
+
+  english.hidden = isPersian;
+  persian.hidden = !isPersian;
+  enButton.setAttribute('aria-pressed', String(!isPersian));
+  faButton.setAttribute('aria-pressed', String(isPersian));
+  title.textContent = isPersian ? 'تماس با من' : 'Contact';
+  document.documentElement.lang = isPersian ? 'fa' : 'en';
+}
+
+function validateContactForm(form){
+  const email = form.querySelector('input[type="email"]').value.trim();
+  const phone = form.querySelector('input[type="tel"]').value.trim();
+  const isPersian = form.closest('#contact-fa') !== null;
+  if(!email && !phone){
+    alert(isPersian
+      ? 'لطفاً برای امکان پاسخ‌گویی، آدرس ایمیل یا شماره موبایل خود را وارد کنید.'
+      : 'Please enter either your email address or your mobile number so I can contact you.');
+    return false;
+  }
+  return true;
+}
+</script>
 </body>
 </html>
