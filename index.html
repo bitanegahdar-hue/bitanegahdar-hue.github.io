@@ -23,53 +23,53 @@ body{
   font-family:Arial,Helvetica,sans-serif;
 }
 .home{
-  min-height:100vh;
+  min-height:100svh;
   width:100%;
   display:flex;
   flex-direction:column;
   align-items:center;
   justify-content:center;
   text-align:center;
-  padding:70px 24px 64px;
+  padding:clamp(18px,3.5vh,34px) 20px;
 }
 .portrait{
   display:block;
-  width: min( min(42vw, 494px), 72vw );
+  width:min(34vw, 34vh, 380px);
   aspect-ratio:1 / 1;
   object-fit:cover;
   object-position:center 38%;
-  margin:0 auto 48px;
+  margin:0 auto clamp(22px,3vh,32px);
 }
 h1{
   margin:0;
-  font-family:Georgia,"Times New Roman",serif;
+  font-family:Arial,Helvetica,sans-serif;
   font-weight:400;
-  font-size:clamp(46px,6.2vw,76px);
-  line-height:1.12;
-  letter-spacing:-1.8px;
+  font-size:clamp(39px,5.2vw,62px);
+  line-height:1.08;
+  letter-spacing:-1.4px;
 }
 .role{
-  margin:27px 0 0;
-  font-size:clamp(11px,1.45vw,18px);
-  line-height:1.8;
-  letter-spacing:.22em;
+  margin:clamp(12px,2vh,18px) 0 0;
+  font-size:clamp(10px,1.15vw,15px);
+  line-height:1.6;
+  letter-spacing:.19em;
   text-transform:uppercase;
   font-weight:400;
 }
-.role .dot{padding:0 13px}
+.role .dot{padding:0 9px}
 .accent-line{
-  width:76px;
-  height:4px;
+  width:64px;
+  height:3px;
   background:var(--accent);
-  margin:34px auto 37px;
+  margin:clamp(19px,2.8vh,27px) auto clamp(20px,2.8vh,28px);
 }
 .intro{
-  max-width:650px;
+  max-width:600px;
   margin:0 auto;
   color:var(--muted);
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(19px,2.15vw,27px);
-  line-height:1.48;
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(17px,1.8vw,23px);
+  line-height:1.4;
   font-weight:400;
 }
 .navigation{
@@ -77,20 +77,20 @@ h1{
   align-items:center;
   justify-content:center;
   flex-wrap:wrap;
-  margin-top:88px;
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(17px,1.85vw,23px);
-  line-height:1.5;
+  margin-top:clamp(34px,5vh,52px);
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(15px,1.55vw,20px);
+  line-height:1.4;
 }
 .navigation a{
   color:var(--ink);
   text-decoration:none;
-  padding:0 39px;
+  padding:0 clamp(15px,2.5vw,30px);
   transition:color .2s ease;
 }
 .navigation a:hover{color:var(--accent)}
 .navigation .separator{
-  height:33px;
+  height:27px;
   width:1.5px;
   background:var(--divider);
 }
@@ -99,38 +99,113 @@ h1{
   min-height:100vh;
   max-width:900px;
   margin:0 auto;
-  padding:90px 28px;
+  padding:70px 28px;
   text-align:center;
 }
 .subpage:target{display:block}
 body:has(.subpage:target) .home{display:none}
 .subpage h2{
-  font:400 clamp(38px,5vw,58px)/1.15 Georgia,"Times New Roman",serif;
+  font:400 clamp(38px,5vw,58px)/1.15 Arial,Helvetica,sans-serif;
   margin:0 0 32px;
 }
 .subpage p{
   max-width:720px;
   margin:0 auto 22px;
   color:var(--muted);
-  font:400 19px/1.8 Georgia,"Times New Roman",serif;
+  font:400 19px/1.8 Arial,Helvetica,sans-serif;
 }
 .subpage a{color:var(--ink);text-decoration:none}
 .subpage a:hover{color:var(--accent)}
 .back{display:inline-block;margin-top:42px;font:16px Arial,sans-serif}
 .portfolio-links,.contact-links{
   display:flex;justify-content:center;gap:18px 30px;flex-wrap:wrap;margin-top:34px;
-  font:17px Georgia,"Times New Roman",serif;
+  font:17px Arial,Helvetica,sans-serif;
 }
+.portfolio-links{flex-direction:column;align-items:center;gap:18px}
+.portfolio-links a{font-weight:700;}
 @media(max-width:650px){
-  .home{padding:52px 20px}
-  .portrait{width:min(76vw,390px);margin-bottom:35px}
-  .role{letter-spacing:.12em;line-height:2}
-  .role .dot{padding:0 5px}
-  .navigation{margin-top:58px;gap:12px 0}
-  .navigation a{padding:8px 15px;font-size:18px}
-  .navigation .separator{height:25px}
-  .intro{max-width:500px}
+  .home{padding:22px 16px}
+  .portrait{width:min(58vw, 30vh, 300px);margin-bottom:23px}
+  h1{font-size:clamp(38px,10vw,54px)}
+  .role{font-size:10px;letter-spacing:.1em;line-height:1.9}
+  .role .dot{padding:0 4px}
+  .accent-line{margin:17px auto 18px}
+  .intro{font-size:18px}
+  .navigation{margin-top:30px;gap:8px 0}
+  .navigation a{padding:7px 12px;font-size:16px}
+  .navigation .separator{height:22px}
 }
+@media(max-height:700px) and (min-width:651px){
+  .home{padding-top:12px;padding-bottom:12px}
+  .portrait{width:min(29vw, 29vh, 300px);margin-bottom:16px}
+  .role{margin-top:10px}
+  .accent-line{margin:14px auto}
+  .navigation{margin-top:24px}
+}
+
+.about-topline{width:64px;height:3px;background:var(--accent);margin:0 auto 24px}
+.language-switch{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:5px;border:1px solid #d8c9bf;border-radius:999px;
+  background:#f1ece3;margin:0 auto 38px;
+  box-shadow:inset 0 1px 3px rgba(40,25,15,.08),0 2px 5px rgba(40,25,15,.05);
+}
+.language-switch button{
+  appearance:none;border:0;border-radius:999px;background:transparent;
+  color:#6d655e;padding:11px 25px;min-width:108px;
+  font:700 14px Arial,Helvetica,sans-serif;letter-spacing:.04em;
+  cursor:pointer;transition:background .18s ease,color .18s ease,box-shadow .18s ease,transform .12s ease;
+}
+.language-switch button:active{transform:translateY(1px)}
+.language-switch button[aria-pressed="true"]{
+  background:var(--ink);color:#fff;
+  box-shadow:0 2px 6px rgba(0,0,0,.2);
+}
+.about-content{max-width:760px;margin:0 auto}
+.about-content[hidden]{display:none}
+.about-content p{max-width:700px}
+.about-lead{font-size:21px!important;color:var(--ink)!important;font-weight:700!important;margin-bottom:30px!important}
+.about-section{
+  margin:34px auto 0;padding:25px 26px 27px;
+  border:1px solid #e4dbd1;border-radius:12px;background:rgba(255,255,255,.34);
+}
+.about-section h3{
+  margin:0 0 18px;font:700 15px/1.4 Arial,Helvetica,sans-serif;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ink);
+}
+.about-section p{margin-bottom:12px}
+.about-facts{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:24px
+}
+.about-facts span,.tool-chip{
+  display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid #dfd2c8;border-radius:999px;padding:9px 15px;
+  color:#514a44;background:#f8f3eb;font:700 13px/1.3 Arial,Helvetica,sans-serif;
+}
+.tool-list{
+  display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto
+}
+.tool-chip{font-size:14px;padding:10px 16px}
+.about-action{
+  display:inline-flex;align-items:center;justify-content:center;
+  margin-top:32px;padding:13px 22px;border:1px solid var(--ink);
+  border-radius:4px;font:700 14px Arial,Helvetica,sans-serif;
+  transition:background .2s,color .2s
+}
+.about-action:hover{background:var(--ink);color:#fff!important}
+.about-persian{direction:rtl}
+.about-persian .about-section h3{letter-spacing:0;text-transform:none;font-size:17px}
+.about-persian .about-section p{font-size:18px;line-height:2}
+.about-persian .about-lead{font-size:22px!important;line-height:1.8!important}
+.about-persian .tool-chip{font-size:14px}
+@media(max-width:650px){
+  .language-switch{margin-bottom:28px}
+  .language-switch button{min-width:94px;padding:10px 18px}
+  .about-section{padding:21px 16px}
+  .about-lead{font-size:18px!important}
+  .about-section p{font-size:16px!important}
+}
+
 </style>
 </head>
 <body>
@@ -149,17 +224,110 @@ body:has(.subpage:target) .home{display:none}
 </main>
 
 <section class="subpage" id="about">
+  <div class="about-topline"></div>
   <h2>About Me</h2>
-  <p><strong>Design is a way of seeing — and asking better questions.</strong></p>
-  <p>I am a graphic designer and brand consultant with more than fifteen years of professional experience across advertising, publishing, construction, technology, packaging, and visual communication.</p>
-  <p>My practice is centered on visual identity, packaging, print, branding, and creative direction — with an ongoing interest in the psychological dimensions of visual communication and human behavior.</p>
-  <p>Alongside my design practice, I am developing a professional path in psychology, counseling, and human resources, exploring the relationship between visual culture, identity, perception, and behavior.</p>
-  <p>15+ years in design · Brand &amp; Visual Identity · Psychology · Visual Culture</p>
-  <p>Core practice: Visual Identity · Packaging · Print &amp; Editorial · Brand Consulting · Creative Direction · Environmental Graphics</p>
-  <p>Tools: Photoshop · Illustrator · InDesign · Lightroom · CorelDRAW · Premiere · Edius · Figma · AI Tools</p>
-  <a href="https://bitanegahdar.ir/" target="_blank" rel="noopener">Open Psychology Website ↗</a><br>
+
+  <div class="language-switch" role="group" aria-label="Choose About page language">
+    <button type="button" id="about-en-button" aria-pressed="true" onclick="setAboutLanguage('en')">English</button>
+    <button type="button" id="about-fa-button" aria-pressed="false" onclick="setAboutLanguage('fa')">فارسی</button>
+  </div>
+
+  <div class="about-content" id="about-en">
+    <p class="about-lead">Design is a way of seeing — and asking better questions.</p>
+    <p>I am a graphic designer and brand consultant with more than fifteen years of professional experience across advertising, publishing, construction, technology, packaging, and visual communication.</p>
+    <p>My practice is centered on visual identity, packaging, print, branding, and creative direction — with an ongoing interest in the psychological dimensions of visual communication and human behavior.</p>
+    <p>Alongside my design practice, I am developing a professional path in psychology, counseling, and human resources, exploring the relationship between visual culture, identity, perception, and behavior.</p>
+
+    <div class="about-facts">
+      <span>15+ Years in Design</span>
+      <span>Brand &amp; Visual Identity</span>
+      <span>Psychology · Visual Culture</span>
+    </div>
+
+    <div class="about-section">
+      <h3>Professional Experience</h3>
+      <p>Professional experience includes advertising, publishing, construction, technology, packaging, social design, print production, and visual communication.</p>
+    </div>
+
+    <div class="about-section">
+      <h3>Core Practice</h3>
+      <div class="tool-list">
+        <span class="tool-chip">Visual Identity</span><span class="tool-chip">Packaging</span>
+        <span class="tool-chip">Print &amp; Editorial</span><span class="tool-chip">Brand Consulting</span>
+        <span class="tool-chip">Creative Direction</span><span class="tool-chip">Environmental Graphics</span>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h3>Tools &amp; Software</h3>
+      <div class="tool-list">
+        <span class="tool-chip">Photoshop</span><span class="tool-chip">Illustrator</span>
+        <span class="tool-chip">InDesign</span><span class="tool-chip">Lightroom</span>
+        <span class="tool-chip">CorelDRAW</span><span class="tool-chip">Premiere</span>
+        <span class="tool-chip">Edius</span><span class="tool-chip">Figma</span>
+        <span class="tool-chip">AI Tools</span>
+      </div>
+    </div>
+    <a class="about-action" href="https://bitanegahdar.ir/" target="_blank" rel="noopener">Open Psychology Website ↗</a>
+  </div>
+
+  <div class="about-content about-persian" id="about-fa" lang="fa" dir="rtl" hidden>
+    <p class="about-lead">طراحی، شیوه‌ای برای دیدن و پرسیدن پرسش‌های بهتر است.</p>
+    <p>من طراح گرافیک و مشاور برند هستم و بیش از پانزده سال تجربه حرفه‌ای در حوزه‌های تبلیغات، نشر، ساخت‌وساز، فناوری، بسته‌بندی و ارتباطات بصری دارم.</p>
+    <p>تمرکز فعالیت حرفه‌ای من بر هویت بصری، بسته‌بندی، طراحی و تولید چاپ، برندینگ و هدایت خلاق است. در کنار این حوزه‌ها، به ابعاد روان‌شناختی ارتباطات بصری و رفتار انسان نیز علاقه‌مندم.</p>
+    <p>هم‌زمان با فعالیت حرفه‌ای در طراحی، مسیر تخصصی خود را در روان‌شناسی، مشاوره و منابع انسانی توسعه می‌دهم و به بررسی ارتباط میان فرهنگ بصری، هویت، ادراک و رفتار می‌پردازم.</p>
+
+    <div class="about-facts">
+      <span>بیش از ۱۵ سال تجربه طراحی</span>
+      <span>برند و هویت بصری</span>
+      <span>روان‌شناسی و فرهنگ بصری</span>
+    </div>
+
+    <div class="about-section">
+      <h3>سوابق حرفه‌ای</h3>
+      <p>تجربه حرفه‌ای من حوزه‌های تبلیغات، نشر، ساخت‌وساز، فناوری، بسته‌بندی، طراحی اجتماعی، تولیدات چاپی و ارتباطات بصری را دربرمی‌گیرد.</p>
+    </div>
+
+    <div class="about-section">
+      <h3>حوزه‌های تخصصی</h3>
+      <div class="tool-list">
+        <span class="tool-chip">هویت بصری</span><span class="tool-chip">بسته‌بندی</span>
+        <span class="tool-chip">چاپ و نشر</span><span class="tool-chip">مشاوره برند</span>
+        <span class="tool-chip">هدایت خلاق</span><span class="tool-chip">گرافیک محیطی</span>
+      </div>
+    </div>
+
+    <div class="about-section">
+      <h3>ابزارها و نرم‌افزارها</h3>
+      <div class="tool-list">
+        <span class="tool-chip">فتوشاپ</span><span class="tool-chip">ایلاستریتور</span>
+        <span class="tool-chip">ایندیزاین</span><span class="tool-chip">لایت‌روم</span>
+        <span class="tool-chip">کورل‌دراو</span><span class="tool-chip">پریمیر</span>
+        <span class="tool-chip">ادیوس</span><span class="tool-chip">فیگما</span>
+        <span class="tool-chip">ابزارهای هوش مصنوعی</span>
+      </div>
+    </div>
+    <a class="about-action" href="https://bitanegahdar.ir/" target="_blank" rel="noopener">ورود به وب‌سایت روان‌شناسی ↗</a>
+  </div>
+
   <a class="back" href="#">← Back to Home</a>
 </section>
+
+<script>
+function setAboutLanguage(language){
+  const english = document.getElementById('about-en');
+  const persian = document.getElementById('about-fa');
+  const enButton = document.getElementById('about-en-button');
+  const faButton = document.getElementById('about-fa-button');
+  const isPersian = language === 'fa';
+
+  english.hidden = isPersian;
+  persian.hidden = !isPersian;
+  enButton.setAttribute('aria-pressed', String(!isPersian));
+  faButton.setAttribute('aria-pressed', String(isPersian));
+  document.documentElement.lang = isPersian ? 'fa' : 'en';
+}
+</script>
 
 <section class="subpage" id="portfolio">
   <h2>Portfolio</h2>
