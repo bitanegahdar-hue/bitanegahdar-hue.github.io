@@ -3,7 +3,6 @@
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -33,10 +32,7 @@ color:inherit;
 text-decoration:none;
 }
 
-
-/* =========================
-   HEADER
-========================= */
+/* HEADER */
 
 header{
 min-height:70vh;
@@ -53,7 +49,7 @@ width:100%;
 max-width:1500px;
 }
 
-.back {
+.back{
 display:inline-flex;
 align-items:center;
 justify-content:center;
@@ -68,7 +64,7 @@ margin-bottom:45px;
 transition:0.3s ease;
 }
 
-.back:hover {
+.back:hover{
 color:#ffffff;
 border-color:#ffffff;
 transform:translateX(-4px);
@@ -98,10 +94,7 @@ color:#888;
 font-size:15px;
 }
 
-
-/* =========================
-   GALLERY
-========================= */
+/* GALLERY */
 
 .gallery-section{
 padding:90px 7%;
@@ -115,10 +108,7 @@ max-width:1500px;
 margin:auto;
 }
 
-
-/* =========================
-   PROJECT BOX
-========================= */
+/* PROJECT BOX */
 
 .project{
 aspect-ratio:1/1;
@@ -135,10 +125,7 @@ border-color:#666;
 transform:translateY(-4px);
 }
 
-
-/* =========================
-   IMAGES
-========================= */
+/* IMAGES */
 
 .project img{
 width:100%;
@@ -152,10 +139,7 @@ transition:.4s ease;
 transform:scale(1.03);
 }
 
-
-/* =========================
-   VIDEOS
-========================= */
+/* VIDEOS */
 
 .project video{
 width:100%;
@@ -190,10 +174,7 @@ background:rgba(255,255,255,.15);
 transform:translate(-50%,-50%) scale(1.08);
 }
 
-
-/* =========================
-   LIGHTBOX
-========================= */
+/* LIGHTBOX */
 
 .lightbox{
 position:fixed;
@@ -241,10 +222,7 @@ line-height:1;
 color:#aaa;
 }
 
-
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer{
 padding:40px;
@@ -255,10 +233,7 @@ font-size:11px;
 letter-spacing:1px;
 }
 
-
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE */
 
 @media(max-width:800px){
 
@@ -292,16 +267,11 @@ grid-template-columns:1fr;
 }
 
 </style>
-
 </head>
-
 
 <body>
 
-
-<!-- =========================
-     HEADER
-========================= -->
+<!-- HEADER -->
 
 <header>
 
@@ -328,20 +298,13 @@ visual concepts, and artistic exploration.
 
 </header>
 
-
-<!-- =========================
-     GALLERY
-     20 IMAGES + 8 VIDEOS
-========================= -->
+<!-- GALLERY: 22 IMAGES + 8 VIDEOS -->
 
 <section class="gallery-section">
 
 <div class="gallery">
 
-
-<!-- =========================
-     IMAGES 01 - 09
-========================= -->
+<!-- IMAGES 01 - 09 -->
 
 <div class="project">
 <img src="creativity (1).webp" alt="Creative Design Project 01" onclick="openImage(this.src)" loading="lazy" decoding="async">
@@ -379,19 +342,13 @@ visual concepts, and artistic exploration.
 <img src="creativity (9).webp" alt="Creative Design Project 09" onclick="openImage(this.src)" loading="lazy" decoding="async">
 </div>
 
-
-<!-- =========================
-     VIDEO 01
-========================= -->
+<!-- VIDEO 01 -->
 
 <div class="project video-project">
 <video src="Vid%20%281%29.mp4" controls preload="none" playsinline onclick="openVideo(this.src)"></video>
 </div>
 
-
-<!-- =========================
-     IMAGES 10 - 18
-========================= -->
+<!-- IMAGES 10 - 18 -->
 
 <div class="project">
 <img src="creativity (10).webp" alt="Creative Design Project 10" onclick="openImage(this.src)" loading="lazy" decoding="async">
@@ -429,10 +386,7 @@ visual concepts, and artistic exploration.
 <img src="creativity (18).webp" alt="Creative Design Project 18" onclick="openImage(this.src)" loading="lazy" decoding="async">
 </div>
 
-
-<!-- =========================
-     VIDEOS 02 - 08
-========================= -->
+<!-- VIDEOS 02 - 08 -->
 
 <div class="project video-project">
 <video src="Vid%20%282%29.mp4" controls preload="none" playsinline onclick="openVideo(this.src)"></video>
@@ -462,17 +416,14 @@ visual concepts, and artistic exploration.
 <video src="Vid%20%288%29.mp4" controls preload="none" playsinline onclick="openVideo(this.src)"></video>
 </div>
 
-
-<!-- =========================
-     NEW IMAGES 19 - 20
-========================= -->
+<!-- IMAGES 19 - 22 -->
 
 <div class="project">
 <img
 src="creativity (19).webp"
 alt="Creative Design Project 19"
 onclick="openImage(this.src)"
- loading="lazy" decoding="async">
+loading="lazy" decoding="async">
 </div>
 
 <div class="project">
@@ -480,18 +431,32 @@ onclick="openImage(this.src)"
 src="creativity (20).webp"
 alt="Creative Design Project 20"
 onclick="openImage(this.src)"
- loading="lazy" decoding="async">
+loading="lazy" decoding="async">
 </div>
 
+<!-- NEW YALDA PROJECTS -->
+
+<div class="project">
+<img
+src="yaldaflex.webp"
+alt="Yalda Flex Design Project"
+onclick="openImage(this.src)"
+loading="lazy" decoding="async">
+</div>
+
+<div class="project">
+<img
+src="yaldatape.webp"
+alt="Yalda Tape Design Project"
+onclick="openImage(this.src)"
+loading="lazy" decoding="async">
+</div>
 
 </div>
 
 </section>
 
-
-<!-- =========================
-     LIGHTBOX
-========================= -->
+<!-- LIGHTBOX -->
 
 <div
 class="lightbox"
@@ -510,7 +475,7 @@ onclick="closeLightbox(event)"
 id="lightbox-image"
 src=""
 alt="Creative Design Project"
- loading="lazy" decoding="async">
+loading="lazy" decoding="async">
 
 <video
 id="lightbox-video"
@@ -520,21 +485,13 @@ playsinline
 
 </div>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
+<!-- FOOTER -->
 
 <footer>
-
 © 2026 BITA NEGAHDAR
-
 </footer>
 
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
@@ -557,7 +514,6 @@ lightbox.classList.add("active");
 
 }
 
-
 /* VIDEO LIGHTBOX */
 
 function openVideo(src){
@@ -577,7 +533,6 @@ lightbox.classList.add("active");
 video.play();
 
 }
-
 
 /* CLOSE LIGHTBOX */
 
@@ -600,7 +555,6 @@ lightbox.classList.remove("active");
 
 }
 
-
 /* ESC KEY */
 
 document.addEventListener("keydown",function(event){
@@ -620,7 +574,6 @@ lightbox.classList.remove("active");
 });
 
 </script>
-
 
 </body>
 </html>
