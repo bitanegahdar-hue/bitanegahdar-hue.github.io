@@ -32,6 +32,8 @@ a{
     text-decoration:none;
 }
 
+/* HEADER */
+
 header{
     min-height:70vh;
     display:flex;
@@ -46,6 +48,8 @@ header{
     width:100%;
     max-width:1500px;
 }
+
+/* BACK BUTTON */
 
 .back{
     display:inline-flex;
@@ -68,6 +72,8 @@ header{
     transform:translateX(-4px);
 }
 
+/* CATEGORY */
+
 .category-label{
     color:#666;
     font-size:11px;
@@ -75,6 +81,8 @@ header{
     text-transform:uppercase;
     margin-bottom:18px;
 }
+
+/* MAIN TITLE */
 
 h1{
     font-family:Helvetica,Arial,sans-serif;
@@ -85,12 +93,16 @@ h1{
     margin-bottom:25px;
 }
 
+/* INTRO */
+
 .intro{
     max-width:650px;
     margin:auto;
     color:#888;
     font-size:15px;
 }
+
+/* GALLERY */
 
 .gallery-section{
     padding:90px 7%;
@@ -103,6 +115,8 @@ h1{
     max-width:1500px;
     margin:auto;
 }
+
+/* PROJECT FRAME */
 
 .project{
     aspect-ratio:25 / 16.74;
@@ -119,6 +133,8 @@ h1{
     transform:translateY(-4px);
 }
 
+/* PROJECT IMAGE */
+
 .project img{
     width:100%;
     height:100%;
@@ -131,6 +147,8 @@ h1{
 .project:hover img{
     transform:scale(1.03);
 }
+
+/* PROJECT TITLE */
 
 .project-title{
     position:absolute;
@@ -145,6 +163,8 @@ h1{
     font-size:12px;
     letter-spacing:1px;
 }
+
+/* LIGHTBOX */
 
 .lightbox{
     position:fixed;
@@ -169,6 +189,8 @@ h1{
     object-fit:contain;
 }
 
+/* CLOSE BUTTON */
+
 .close{
     position:absolute;
     top:25px;
@@ -179,6 +201,8 @@ h1{
     font-weight:300;
 }
 
+/* FOOTER */
+
 footer{
     padding:40px;
     text-align:center;
@@ -187,6 +211,8 @@ footer{
     font-size:11px;
     letter-spacing:1px;
 }
+
+/* TABLET */
 
 @media(max-width:800px){
 
@@ -201,6 +227,8 @@ footer{
 
 }
 
+/* MOBILE */
+
 @media(max-width:500px){
 
     .gallery{
@@ -214,6 +242,8 @@ footer{
 </head>
 
 <body>
+
+<!-- HEADER -->
 
 <header>
 
@@ -243,6 +273,8 @@ for different brands, organizations, and communication purposes.
 </div>
 
 </header>
+
+<!-- GALLERY -->
 
 <section class="gallery-section">
 
@@ -309,55 +341,15 @@ for different brands, organizations, and communication purposes.
 </div>
 
 <div class="project">
-<img src="logo (13).webp" alt="Logo Project 13" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<img src="11.webp" alt="Logo Project 13" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
 <div class="project-title">Project 13</div>
-</div>
-
-<div class="project">
-<img src="logo (14).webp" alt="Logo Project 14" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 14</div>
-</div>
-
-<div class="project">
-<img src="logo (15).webp" alt="Logo Project 15" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 15</div>
-</div>
-
-<div class="project">
-<img src="logo (16).webp" alt="Logo Project 16" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 16</div>
-</div>
-
-<div class="project">
-<img src="logo (17).webp" alt="Logo Project 17" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 17</div>
-</div>
-
-<div class="project">
-<img src="logo (18).webp" alt="Logo Project 18" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 18</div>
-</div>
-
-<div class="project">
-<img src="logo (19).webp" alt="Logo Project 19" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 19</div>
-</div>
-
-<div class="project">
-<img src="logo (20).webp" alt="Logo Project 20" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 20</div>
-</div>
-
-<!-- NEW PROJECT -->
-
-<div class="project">
-<img src="11.webp" alt="Logo Project 21" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
-<div class="project-title">Project 21</div>
 </div>
 
 </div>
 
 </section>
+
+<!-- LIGHTBOX -->
 
 <div class="lightbox"
 id="lightbox"
@@ -369,9 +361,13 @@ onclick="closeLightbox()">
 
 </div>
 
+<!-- FOOTER -->
+
 <footer>
 © 2026 BITA NEGAHDAR
 </footer>
+
+<!-- JAVASCRIPT -->
 
 <script>
 
