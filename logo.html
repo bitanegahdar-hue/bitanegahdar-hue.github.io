@@ -1,8 +1,8 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -11,869 +11,416 @@
 <style>
 
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
 }
 
 html{
-scroll-behavior:smooth;
+    scroll-behavior:smooth;
 }
 
 body{
-background:#000;
-color:#fff;
-font-family:Arial, Helvetica, sans-serif;
-line-height:1.7;
+    background:#000;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.7;
 }
 
 a{
-color:inherit;
-text-decoration:none;
+    color:inherit;
+    text-decoration:none;
 }
 
-
-/* =========================
-   HEADER
-========================= */
+/* HEADER */
 
 header{
-min-height:70vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:100px 7% 70px;
-border-bottom:1px solid #1c1c1c;
+    min-height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:100px 7% 70px;
+    border-bottom:1px solid #1c1c1c;
 }
 
 .hero-content{
-width:100%;
-max-width:1500px;
+    width:100%;
+    max-width:1500px;
 }
 
-
-/* =========================
-   BACK BUTTON
-========================= */
+/* BACK BUTTON */
 
 .back{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-
-width:42px;
-height:42px;
-
-color:#777777;
-
-font-size:28px;
-font-weight:300;
-
-border:1px solid #333333;
-border-radius:50%;
-
-margin-bottom:45px;
-
-transition:0.3s ease;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:42px;
+    height:42px;
+    color:#777777;
+    font-size:28px;
+    font-weight:300;
+    border:1px solid #333333;
+    border-radius:50%;
+    margin-bottom:45px;
+    transition:0.3s ease;
 }
 
 .back:hover{
-color:#ffffff;
-border-color:#ffffff;
-transform:translateX(-4px);
+    color:#ffffff;
+    border-color:#ffffff;
+    transform:translateX(-4px);
 }
 
-
-/* =========================
-   CATEGORY
-========================= */
+/* CATEGORY */
 
 .category-label{
-color:#666;
-font-size:11px;
-letter-spacing:4px;
-text-transform:uppercase;
-margin-bottom:18px;
+    color:#666;
+    font-size:11px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    margin-bottom:18px;
 }
 
-
-/* =========================
-   MAIN TITLE
-========================= */
+/* MAIN TITLE */
 
 h1{
-font-family:Helvetica,Arial,sans-serif;
-
-font-size:clamp(48px,8vw,110px);
-
-font-weight:700;
-
-letter-spacing:4px;
-
-line-height:1;
-
-margin-bottom:25px;
+    font-family:Helvetica,Arial,sans-serif;
+    font-size:clamp(48px,8vw,110px);
+    font-weight:700;
+    letter-spacing:4px;
+    line-height:1;
+    margin-bottom:25px;
 }
 
-
-/* =========================
-   INTRO
-========================= */
+/* INTRO */
 
 .intro{
-max-width:650px;
-
-margin:auto;
-
-color:#888;
-
-font-size:15px;
+    max-width:650px;
+    margin:auto;
+    color:#888;
+    font-size:15px;
 }
 
-
-/* =========================
-   GALLERY
-========================= */
+/* GALLERY */
 
 .gallery-section{
-padding:90px 7%;
+    padding:90px 7%;
 }
-
 
 .gallery{
-display:grid;
-
-grid-template-columns:repeat(3,1fr);
-
-gap:18px;
-
-max-width:1500px;
-
-margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    max-width:1500px;
+    margin:auto;
 }
 
-
-/* =========================
-   PROJECT FRAME
-   IMAGE RATIO: 25 / 16.74
-========================= */
+/* PROJECT FRAME */
 
 .project{
-
-aspect-ratio:25 / 16.74;
-
-background:#0d0d0d;
-
-border:1px solid #252525;
-
-position:relative;
-
-overflow:hidden;
-
-cursor:pointer;
-
-transition:0.4s ease;
+    aspect-ratio:25 / 16.74;
+    background:#0d0d0d;
+    border:1px solid #252525;
+    position:relative;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.4s ease;
 }
-
 
 .project:hover{
-
-border-color:#666;
-
-transform:translateY(-4px);
-
+    border-color:#666;
+    transform:translateY(-4px);
 }
 
-
-/* =========================
-   PROJECT IMAGE
-========================= */
+/* PROJECT IMAGE */
 
 .project img{
-
-width:100%;
-
-height:100%;
-
-display:block;
-
-object-fit:cover;
-
-object-position:center;
-
-transition:0.4s ease;
-
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+    object-position:center;
+    transition:0.4s ease;
 }
-
 
 .project:hover img{
-
-transform:scale(1.03);
-
+    transform:scale(1.03);
 }
 
-
-/* =========================
-   PROJECT TITLE
-========================= */
+/* PROJECT TITLE */
 
 .project-title{
-
-position:absolute;
-
-bottom:0;
-
-left:0;
-
-width:100%;
-
-padding:35px 20px 18px;
-
-background:linear-gradient(
-transparent,
-rgba(0,0,0,.85)
-);
-
-font-size:12px;
-
-letter-spacing:1px;
-
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    padding:35px 20px 18px;
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.85)
+    );
+    font-size:12px;
+    letter-spacing:1px;
 }
 
-
-/* =========================
-   LIGHTBOX
-========================= */
+/* LIGHTBOX */
 
 .lightbox{
-
-position:fixed;
-
-inset:0;
-
-background:rgba(0,0,0,.94);
-
-display:none;
-
-align-items:center;
-
-justify-content:center;
-
-z-index:100;
-
-padding:30px;
-
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.94);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    z-index:100;
+    padding:30px;
 }
-
 
 .lightbox.active{
-
-display:flex;
-
+    display:flex;
 }
-
 
 .lightbox img{
-
-max-width:92vw;
-
-max-height:88vh;
-
-width:auto;
-
-height:auto;
-
-object-fit:contain;
-
+    max-width:92vw;
+    max-height:88vh;
+    width:auto;
+    height:auto;
+    object-fit:contain;
 }
 
-
-/* =========================
-   CLOSE BUTTON
-========================= */
+/* CLOSE BUTTON */
 
 .close{
-
-position:absolute;
-
-top:25px;
-
-right:35px;
-
-font-size:35px;
-
-color:#fff;
-
-cursor:pointer;
-
-font-weight:300;
-
+    position:absolute;
+    top:25px;
+    right:35px;
+    font-size:35px;
+    color:#fff;
+    cursor:pointer;
+    font-weight:300;
 }
 
-
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer{
-
-padding:40px;
-
-text-align:center;
-
-border-top:1px solid #1c1c1c;
-
-color:#555;
-
-font-size:11px;
-
-letter-spacing:1px;
-
+    padding:40px;
+    text-align:center;
+    border-top:1px solid #1c1c1c;
+    color:#555;
+    font-size:11px;
+    letter-spacing:1px;
 }
 
-
-/* =========================
-   TABLET
-========================= */
+/* TABLET */
 
 @media(max-width:800px){
 
-.gallery{
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+        gap:18px;
+    }
 
-grid-template-columns:repeat(2,1fr);
-
-gap:10px;
-
-}
-
-.gallery-section{
-
-padding:60px 5%;
+    .gallery-section{
+        padding:60px 5%;
+    }
 
 }
 
-}
-
-
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE */
 
 @media(max-width:500px){
 
-.gallery{
-
-grid-template-columns:1fr;
-
-}
+    .gallery{
+        grid-template-columns:1fr;
+        gap:22px;
+    }
 
 }
 
 </style>
-
 </head>
-
 
 <body>
 
-
-<!-- =========================
-     HEADER
-========================= -->
+<!-- HEADER -->
 
 <header>
 
 <div class="hero-content">
 
-
-<a
-href="index.html"
+<a href="index.html"
 class="back"
-aria-label="Back to Portfolio"
->
+aria-label="Back to Portfolio">
 
 ←
 
 </a>
 
-
 <div class="category-label">
-
 Selected Work
-
 </div>
 
-
 <h1>
-
 Logo & Visual Identity
-
 </h1>
 
-
 <p class="intro">
-
 A selection of logo design and visual identity projects developed
 for different brands, organizations, and communication purposes.
-
 </p>
-
 
 </div>
 
 </header>
 
-
-
-<!-- =========================
-     GALLERY
-========================= -->
+<!-- GALLERY -->
 
 <section class="gallery-section">
 
-
 <div class="gallery">
 
+<div class="project">
+<img src="logo (1).webp" alt="Logo Project 01" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 01</div>
+</div>
 
 <div class="project">
-
-<img
-src="logo (1).webp"
-alt="Logo Project 01"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 01
-
+<img src="logo (2).webp" alt="Logo Project 02" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 02</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (2).webp"
-alt="Logo Project 02"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 02
-
+<img src="logo (3).webp" alt="Logo Project 03" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 03</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (3).webp"
-alt="Logo Project 03"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 03
-
+<img src="logo (4).webp" alt="Logo Project 04" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 04</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (4).webp"
-alt="Logo Project 04"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 04
-
+<img src="logo.5.webp" alt="Logo Project 05" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 05</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo.5.webp"
-alt="Logo Project 05"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 05
-
+<img src="logo (6).webp" alt="Logo Project 06" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 06</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (6).webp"
-alt="Logo Project 06"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 06
-
+<img src="logo.7.webp" alt="Logo Project 07" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 07</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo.7.webp"
-alt="Logo Project 07"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 07
-
+<img src="logo-8.webp" alt="Logo Project 08" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 08</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo-8.webp"
-alt="Logo Project 08"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 08
-
+<img src="logo (9).webp" alt="Logo Project 09" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 09</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (9).webp"
-alt="Logo Project 09"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 09
-
+<img src="logo (10).webp" alt="Logo Project 10" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 10</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (10).webp"
-alt="Logo Project 10"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 10
-
+<img src="logo (11).webp" alt="Logo Project 11" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 11</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (11).webp"
-alt="Logo Project 11"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 11
-
+<img src="logo (12).webp" alt="Logo Project 12" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 12</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (12).webp"
-alt="Logo Project 12"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 12
-
+<img src="logo (13).webp" alt="Logo Project 13" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 13</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (13).webp"
-alt="Logo Project 13"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 13
-
+<img src="logo (14).webp" alt="Logo Project 14" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 14</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (14).webp"
-alt="Logo Project 14"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 14
-
+<img src="logo (15).webp" alt="Logo Project 15" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 15</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (15).webp"
-alt="Logo Project 15"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 15
-
+<img src="logo (16).webp" alt="Logo Project 16" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 16</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (16).webp"
-alt="Logo Project 16"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 16
-
+<img src="logo (17).webp" alt="Logo Project 17" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 17</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (17).webp"
-alt="Logo Project 17"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 17
-
+<img src="logo (18).webp" alt="Logo Project 18" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 18</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (18).webp"
-alt="Logo Project 18"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 18
-
+<img src="logo (19).webp" alt="Logo Project 19" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 19</div>
 </div>
-
-</div>
-
-
 
 <div class="project">
-
-<img
-src="logo (19).webp"
-alt="Logo Project 19"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 19
-
+<img src="logo (20).webp" alt="Logo Project 20" onclick="openLightbox(this.src)" loading="lazy" decoding="async">
+<div class="project-title">Project 20</div>
 </div>
-
-</div>
-
-
-
-<div class="project">
-
-<img
-src="logo (20).webp"
-alt="Logo Project 20"
-onclick="openLightbox(this.src)"
- loading="lazy" decoding="async">
-
-<div class="project-title">
-
-Project 20
-
-</div>
-
-</div>
-
 
 </div>
 
 </section>
 
+<!-- LIGHTBOX -->
 
-
-<!-- =========================
-     LIGHTBOX
-========================= -->
-
-<div
-class="lightbox"
+<div class="lightbox"
 id="lightbox"
-onclick="closeLightbox()"
->
+onclick="closeLightbox()">
 
+<span class="close">×</span>
 
-<span class="close">
-
-×
-
-</span>
-
-
-<img
-id="lightbox-image"
-src=""
-alt="Logo Project"
- loading="lazy" decoding="async">
-
+<img id="lightbox-image" src="" alt="Logo Project">
 
 </div>
 
-
-
-<!-- =========================
-     FOOTER
-========================= -->
+<!-- FOOTER -->
 
 <footer>
-
 © 2026 BITA NEGAHDAR
-
 </footer>
 
-
-
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+<!-- JAVASCRIPT -->
 
 <script>
 
-
 function openLightbox(src){
 
-document
-.getElementById("lightbox-image")
-.src = src;
+    document.getElementById("lightbox-image").src = src;
 
-document
-.getElementById("lightbox")
-.classList.add("active");
+    document.getElementById("lightbox").classList.add("active");
 
 }
-
 
 function closeLightbox(){
 
-document
-.getElementById("lightbox")
-.classList.remove("active");
+    document.getElementById("lightbox").classList.remove("active");
 
 }
 
-
 </script>
 
-
 </body>
-
 </html>
